@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project status
+    url: https://github.com/fisherman69/smart-lure-ai/blob/main/README.md
+    about: Early stage and not yet functional. Read the status note before reporting a missing feature as a defect.

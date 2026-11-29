@@ -1,0 +1,28 @@
+name: Bug report
+description: A document overclaims, a link is wrong, or the firmware skeleton fails to build
+title: "[bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project is a pre-prototype. A bug is a broken document, a skeleton that does not build, or a sentence that states a result nobody measured. Missing planned features belong in the feature request template.
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Name the file and the wording or the command.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Tool versions, board, or a quote of the sentence. Skip anything you did not actually run.
+    validations:
+      required: false

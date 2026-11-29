@@ -1,0 +1,43 @@
+name: Design or feature note
+description: Propose a change to the plan, the architecture, or a later milestone
+title: "[design] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The lure is not functional. Describe the change as a goal or a task. Do not file measured performance, catch rates, or runtime unless you include the method and the observations.
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Roadmap phase
+      options:
+        - Phase 0 — plan
+        - Phase 1 — bench electronics
+        - Phase 2 — mass, balance, capsule
+        - Phase 3 — BLE and session log
+        - Phase 4 — pattern playback
+        - Phase 5 — suggestions and strike flags
+        - Phase 6 — field manners
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How will someone know it is done
+      description: An exit check a reviewer can apply without owning the hardware.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Waterproofing, battery, weight, or honesty risks
+      description: Call out a lithium cell, a leak path, a balance change, or a claim that could be read as a test result.
+    validations:
+      required: false
