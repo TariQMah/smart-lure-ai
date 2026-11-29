@@ -31,7 +31,7 @@ Nothing in this section is implemented. It is the path the design is aiming at.
 4. An attractant state machine on the microcontroller turns that command into LED timing and, if a motor is even fitted, vibration timing. Patterns are experiments. No pattern in this repo is a known fish-catching recipe.
 5. The phone stores the session. The angler can mark a catch or confirm a strike. Suggestions, when they exist, are computed on the phone from that log and from the live conditions, then sent back as a pattern name, a retrieve note, and a depth note.
 
-A block diagram and the same path as a data-flow sequence are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Phased milestones are in [docs/ROADMAP.md](docs/ROADMAP.md).
+A block diagram and the same path as a data-flow sequence are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Phased milestones are in [docs/ROADMAP.md](docs/ROADMAP.md). Candidate parts and price ranges, all marked as estimates, are in [hardware/BOM.md](hardware/BOM.md).
 
 ## Planned features
 
